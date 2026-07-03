@@ -96,3 +96,6 @@ streamlit run dashboard.py
 ## Tech stack
 
 pandas · numpy · Plotly · Streamlit
+
+## Live Dashboard
+View the interactive dashboard: **[Football Clubs Analysis](https://football-clubs-analysis-estxwnt...streamlit.app)**
