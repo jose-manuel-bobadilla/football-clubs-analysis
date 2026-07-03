@@ -98,4 +98,4 @@ streamlit run dashboard.py
 pandas · numpy · Plotly · Streamlit
 
 ## Live Dashboard
-View the interactive dashboard: **[Football Clubs Analysis](https://football-clubs-analysis-estxwnt...streamlit.app)**
+View the interactive dashboard: **[Football Clubs Analysis](https://football-clubs-analysis-estxwntovcmwdmvocetqxa.streamlit.app/)**
